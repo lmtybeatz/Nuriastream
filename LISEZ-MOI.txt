@@ -1,0 +1,5 @@
+Déploiement sur Cloudflare Pages
+
+Le fichier index.html est à la racine de cette archive. Dans Cloudflare Pages, utilisez l’importation directe (glisser-déposer / upload des fichiers statiques) et téléversez cette archive ZIP.
+
+Note : les formulaires « Donner mon avis » et « Prochaines sorties » sont des démonstrations. Ils ne sauvegardent ni avis ni numéros de téléphone. Les liens des plateformes sont également des liens de démonstration.
